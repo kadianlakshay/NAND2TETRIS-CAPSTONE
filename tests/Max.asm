@@ -1,0 +1,18 @@
+// Computes max(7, 9) into RAM[0]
+@7
+D=A
+@0
+M=D
+@9
+D=A
+@0
+D=M-D
+@OUTPUT_FIRST
+D;JGT
+@9
+D=A
+@0
+M=D
+(OUTPUT_FIRST)
+@OUTPUT_FIRST
+0;JMP

@@ -1,0 +1,24 @@
+// Minimal rectangle smoke-test source; official Rect.asm is supplied with course materials.
+@SCREEN
+D=A
+@R0
+M=D
+@16
+D=A
+@R1
+M=D
+(LOOP)
+@R0
+A=M
+M=-1
+@32
+D=A
+@R0
+M=D+M
+@R1
+MD=M-1
+@LOOP
+D;JGT
+(END)
+@END
+0;JMP
